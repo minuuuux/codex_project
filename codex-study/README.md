@@ -8,6 +8,7 @@ Python 기본 문법과 테스트 작성을 연습하는 작은 프로젝트입�
 - `test_calculator.py`: 계산기 함수와 CLI 출력에 대한 pytest 테스트
 - `greet.py`: 이름을 입력받아 인사말을 출력하는 프로그램
 - `utils.py`: 인사말 생성 유틸리티 함수
+- `fastapi_depends_example.py`: FastAPI `Depends` 의존성 주입 예제
 - `index.html`: 간단한 HTML 예제 파일
 
 ## 설치
@@ -46,6 +47,20 @@ python greet.py
 
 이름을 입력하면 한국어와 영어 인사말을 함께 출력합니다.
 
+## FastAPI Depends 예제 실행
+
+FastAPI와 Uvicorn이 설치되어 있다면 다음 명령으로 실행할 수 있습니다.
+
+```bash
+uvicorn fastapi_depends_example:app --reload
+```
+
+예시 요청:
+
+```bash
+curl "http://127.0.0.1:8000/books?category=programming&skip=0&limit=2"
+```
+
 ## 테스트 실행
 
 이 프로젝트에서는 가상환경의 Python으로 pytest를 실행합니다.
@@ -53,4 +68,3 @@ python greet.py
 ```bash
 .venv/bin/python -m pytest
 ```
-
