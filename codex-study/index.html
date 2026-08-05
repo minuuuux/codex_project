@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>민우 소개 페이지</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      font-family: "Noto Serif KR", "Apple SD Gothic Neo", Georgia, serif;
+      color: #12313a;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(45, 212, 191, 0.34), transparent 30%),
+        linear-gradient(135deg, #e6fffb 0%, #d9f6f2 42%, #f8fbf7 100%);
+    }
+
+    .profile {
+      width: min(100%, 520px);
+      padding: 52px 46px;
+      border: 1px solid rgba(15, 118, 110, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 28px 80px rgba(17, 94, 89, 0.18);
+      text-align: center;
+      backdrop-filter: blur(18px);
+    }
+
+    .label {
+      margin: 0 0 16px;
+      color: #0f766e;
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      color: #082f33;
+      font-size: clamp(42px, 9vw, 72px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .intro {
+      margin: 22px auto 34px;
+      max-width: 390px;
+      color: #355861;
+      font-size: 19px;
+      line-height: 1.7;
+    }
+
+    .contact-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 28px;
+      border-radius: 8px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 14px 28px rgba(15, 118, 110, 0.24);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .contact-button:hover,
+    .contact-button:focus-visible {
+      box-shadow: 0 20px 36px rgba(15, 118, 110, 0.3);
+      filter: saturate(1.12);
+      transform: translateY(-4px);
+    }
+
+    .contact-button:focus-visible {
+      outline: 3px solid rgba(20, 184, 166, 0.35);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 18px;
+      }
+
+      .profile {
+        padding: 38px 24px;
+      }
+
+      .intro {
+        font-size: 16px;
+      }
+
+      .contact-button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <p class="label">안녕하세요</p>
+    <h1>민우</h1>
+    <p class="intro">배우고 만들며 성장하는 개발 입문자입니다.</p>
+    <a class="contact-button" href="mailto:hello@example.com">연락하기</a>
+  </main>
+</body>
+</html>

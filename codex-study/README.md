@@ -1,0 +1,38 @@
+# Codex Study
+
+Python 기본 문법과 테스트 작성을 연습하는 작은 프로젝트입니다.
+
+## 구성
+
+- `calculator.py`: 덧셈, 뺄셈, 곱셈, 거듭제곱, 나눗셈을 지원하는 계산기 프로그램
+- `test_calculator.py`: 계산기 함수와 CLI 출력에 대한 pytest 테스트
+- `greet.py`: 이름을 입력받아 인사말을 출력하는 프로그램
+- `utils.py`: 인사말 생성 유틸리티 함수
+- `index.html`: 간단한 HTML 예제 파일
+
+## 계산기 실행
+
+```bash
+python calculator.py
+```
+
+지원하는 연산자는 `+`, `-`, `*`, `**`, `/`입니다.
+
+나눗셈에서 두 번째 값이 `0`이면 `ValueError`가 발생하며, CLI에서는 `0으로 나눌 수 없습니다.` 메시지를 출력합니다.
+
+## 인사말 프로그램 실행
+
+```bash
+python greet.py
+```
+
+이름을 입력하면 한국어와 영어 인사말을 함께 출력합니다.
+
+## 테스트 실행
+
+이 프로젝트에서는 가상환경의 Python으로 pytest를 실행합니다.
+
+```bash
+.venv/bin/python -m pytest
+```
+
