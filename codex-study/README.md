@@ -10,6 +10,24 @@ Python 기본 문법과 테스트 작성을 연습하는 작은 프로젝트입�
 - `utils.py`: 인사말 생성 유틸리티 함수
 - `index.html`: 간단한 HTML 예제 파일
 
+## 설치
+
+Python 3.10 이상을 준비한 뒤, 프로젝트 루트에서 가상환경을 만들고 필요한 패키지를 설치합니다.
+
+```bash
+python -m venv codex-study/.venv
+codex-study/.venv/bin/python -m pip install --upgrade pip
+codex-study/.venv/bin/python -m pip install pytest fastapi uvicorn
+```
+
+이미 `codex-study` 디렉터리에 들어와 있다면 다음처럼 실행해도 됩니다.
+
+```bash
+python -m venv .venv
+.venv/bin/python -m pip install --upgrade pip
+.venv/bin/python -m pip install pytest fastapi uvicorn
+```
+
 ## 계산기 실행
 
 ```bash
