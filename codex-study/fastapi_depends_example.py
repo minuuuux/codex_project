@@ -1,3 +1,4 @@
+# FastAPI Depends로 공통 필터 의존성을 재사용하는 예제 파일입니다.
 from typing import Annotated
 
 from fastapi import Depends, FastAPI
@@ -18,6 +19,7 @@ async def common_filters(
     skip: int = 0,
     limit: int = 10,
 ) -> dict[str, str | int | None]:
+    """공통 쿼리 파라미터를 필터 딕셔너리로 묶어 반환합니다."""
     # 여러 엔드포인트에서 공통으로 쓰는 쿼리 파라미터를 한곳에서 처리합니다.
     return {"category": category, "skip": skip, "limit": limit}
 
@@ -27,6 +29,7 @@ CommonFilters = Annotated[dict[str, str | int | None], Depends(common_filters)]
 
 @app.get("/books")
 async def read_books(filters: CommonFilters) -> dict[str, object]:
+    """공통 필터를 적용한 책 목록 응답을 반환합니다."""
     category = filters["category"]
     skip = int(filters["skip"])
     limit = int(filters["limit"])
@@ -43,6 +46,7 @@ async def read_books(filters: CommonFilters) -> dict[str, object]:
 
 @app.get("/summary")
 async def read_summary(filters: CommonFilters) -> dict[str, object]:
+    """공통 필터와 전체 책 수를 포함한 요약 응답을 반환합니다."""
     return {
         "message": "Depends로 주입된 공통 필터입니다.",
         "filters": filters,
