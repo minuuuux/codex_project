@@ -1,0 +1,36 @@
+[2026-08-12T01:21:50.380983247+00:00] startup: base_url=https://chatgpt.com/backend-api path_style=wham
+[2026-08-12T01:21:50.383905460+00:00] auth: mode=ChatGPT account_id=31117d2d-9268-4e0e-b479-067c381fb1ec
+[2026-08-12T01:21:50.385785965+00:00] auth: set ChatGPT-Account-Id header: 31117d2d-9268-4e0e-b479-067c381fb1ec
+[2026-08-12T01:21:50.397664280+00:00] startup: wham_force_internal=false ua=codex_cli_rs/0.147.0 (Ubuntu 24.4.0; x86_64) WindowsTerminal (codex_cloud_tasks_tui)
+[[2026-08-12T01:21:50.479874511+00:002026-08-12T01:21:50.480063519+00:00] ] env: git origins: ["https://github.com/minuuuux/codex_project.git"]env: parsed HTTP GitHub origin => minuuuux/codex_project
+
+[2026-08-12T01:21:50.482161337+00:00] env: parsed HTTP GitHub origin => minuuuux/codex_project
+[2026-08-12T01:21:50.484037969+00:00] env: GET https://chatgpt.com/backend-api/wham/environments/by-repo/github/minuuuux/codex_project
+[2026-08-12T01:21:50.781642748+00:00] http.list_tasks: env=<all> limit=20 cursor_in=<none> cursor_out=<none> items=0
+[2026-08-12T01:21:50.783760198+00:00] refresh.apply: env=<all> count=0
+[2026-08-12T01:21:50.801525105+00:00] env: status=400 Bad Request content-type=application/json
+[2026-08-12T01:21:50.842998253+00:00] env: status=400 Bad Request content-type=application/json
+[2026-08-12T01:21:50.845230566+00:00] env: by-repo fetch failed for minuuuux/codex_project: GET https://chatgpt.com/backend-api/wham/environments/by-repo/github/minuuuux/codex_project failed: 400 Bad Request; content-type=application/json; body={"detail":{"type":"environment_repo_access_failed","message":"Codex can’t access this repository. Confirm Codex has access on GitHub and try again.","repo_full_name":"minuuuux/codex_project"}}
+[2026-08-12T01:21:50.847165455+00:00] env: GET https://chatgpt.com/backend-api/wham/environments
+[2026-08-12T01:21:51.111269640+00:00] env: status=200 OK content-type=application/json
+[2026-08-12T01:21:51.114016520+00:00] env: /environments JSON (pretty):
+[]
+[2026-08-12T01:21:51.221489276+00:00] env: status=200 OK content-type=application/json
+[2026-08-12T01:28:18.305464073+00:00] startup: base_url=https://chatgpt.com/backend-api path_style=wham
+[2026-08-12T01:28:18.307931060+00:00] auth: mode=ChatGPT account_id=31117d2d-9268-4e0e-b479-067c381fb1ec
+[2026-08-12T01:28:18.309929030+00:00] auth: set ChatGPT-Account-Id header: 31117d2d-9268-4e0e-b479-067c381fb1ec
+[2026-08-12T01:28:18.322376623+00:00] startup: wham_force_internal=false ua=codex_cli_rs/0.147.0 (Ubuntu 24.4.0; x86_64) WindowsTerminal (codex_cloud_tasks_tui)
+[[2026-08-12T01:28:18.402707556+00:002026-08-12T01:28:18.402328175+00:00] ] env: parsed HTTP GitHub origin => minuuuux/codex_projectenv: git origins: ["https://github.com/minuuuux/codex_project.git"]
+
+[2026-08-12T01:28:18.404689776+00:00] env: parsed HTTP GitHub origin => minuuuux/codex_project
+[2026-08-12T01:28:18.406333245+00:00] env: GET https://chatgpt.com/backend-api/wham/environments/by-repo/github/minuuuux/codex_project
+[2026-08-12T01:28:18.625197089+00:00] env: status=400 Bad Request content-type=application/json
+[2026-08-12T01:28:18.780171099+00:00] http.list_tasks: env=<all> limit=20 cursor_in=<none> cursor_out=<none> items=0
+[2026-08-12T01:28:18.782855597+00:00] refresh.apply: env=<all> count=0
+[2026-08-12T01:28:18.857185276+00:00] env: status=400 Bad Request content-type=application/json
+[2026-08-12T01:28:18.859661322+00:00] env: by-repo fetch failed for minuuuux/codex_project: GET https://chatgpt.com/backend-api/wham/environments/by-repo/github/minuuuux/codex_project failed: 400 Bad Request; content-type=application/json; body={"detail":{"type":"environment_repo_access_failed","message":"Codex can’t access this repository. Confirm Codex has access on GitHub and try again.","repo_full_name":"minuuuux/codex_project"}}
+[2026-08-12T01:28:18.861844731+00:00] env: GET https://chatgpt.com/backend-api/wham/environments
+[2026-08-12T01:28:19.000317898+00:00] env: status=200 OK content-type=application/json
+[2026-08-12T01:28:19.088495727+00:00] env: status=200 OK content-type=application/json
+[2026-08-12T01:28:19.091187115+00:00] env: /environments JSON (pretty):
+[]

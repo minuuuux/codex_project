@@ -1,0 +1,7 @@
+# TaskFlow 직접 의존성
+fastapi==0.141.1
+openai-codex==0.144.4
+pydantic==2.13.4
+pytest==9.1.1
+requests==2.34.2
+uvicorn==0.52.1
